@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All India Computer Saksharta Mission | AICSM — Digital Literacy & Skill Development</title>
+  <meta name="description" content="All India Computer Saksharta Mission (AICSM) empowers India through computer literacy, vocational skill training, and Pan-India training center franchises since 1999." />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              DEFAULT: '#0F2A4A',
+              light: '#1B3F6B',
+              dark: '#091B30',
+            },
+            saffron: {
+              DEFAULT: '#F57C00',
+              hover: '#E06D00',
+              light: '#FFF3E0',
+            },
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-saffron selection:text-white overflow-x-hidden">
+
+  <!-- ==================== NAVIGATION BAR ==================== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-11 h-11 rounded-xl bg-navy flex items-center justify-center text-white font-extrabold text-lg shadow-md group-hover:bg-navy-light transition-colors">
+            <span class="text-saffron">AI</span>CSM
+          </div>
+          <div class="flex flex-col">
+            <span class="text-navy font-extrabold text-base sm:text-lg leading-tight tracking-tight">AICSM</span>
+            <span class="text-slate-500 text-xs font-medium leading-tight hidden sm:block">All India Computer Saksharta Mission</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7" aria-label="Primary Navigation">
+          <a href="#about" class="text-sm font-semibold text-slate-600 hover:text-navy transition-colors">About</a>
+          <a href="#courses" class="text-sm font-semibold text-slate-600 hover:text-navy transition-colors">Courses</a>
+          <a href="#franchise" class="text-sm font-semibold text-slate-600 hover:text-navy transition-colors">Franchise</a>
+          <a href="#network" class="text-sm font-semibold text-slate-600 hover:text-navy transition-colors">Network &amp; Links</a>
+          <a href="#enquire" class="text-sm font-semibold text-slate-600 hover:text-navy transition-colors">Enquire</a>
+        </nav>
+
+        <!-- Desktop CTA Buttons -->
+        <div class="hidden lg:flex items-center gap-3">
+          <a
+            href="https://allindiacomputersakshartamission.setmore.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-4 py-2.5 rounded-xl text-sm font-semibold text-navy bg-slate-100 hover:bg-slate-200 transition-colors"
+          >
+            Book Appointment
+          </a>
+          <a
+            href="#enquire"
+            class="px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-saffron hover:bg-saffron-hover shadow-sm hover:shadow transition-all"
+          >
+            Apply for Franchise
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          class="lg:hidden inline-flex items-center justify-center p-3 rounded-xl text-navy hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-saffron"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-100 hover:text-navy">About &amp; Mission</a>
+      <a href="#courses" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-100 hover:text-navy">Popular Courses</a>
+      <a href="#franchise" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-100 hover:text-navy">Franchise Opportunity</a>
+      <a href="#network" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-100 hover:text-navy">Official Network &amp; Links</a>
+      <a href="#enquire" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-100 hover:text-navy">Enquiry Form</a>
+      <div class="pt-3 border-t border-slate-200 flex flex-col gap-2.5">
+        <a
+          href="https://allindiacomputersakshartamission.setmore.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full text-center px-4 py-3 rounded-xl text-sm font-semibold text-navy bg-slate-100 hover:bg-slate-200"
+        >
+          Book Appointment
+        </a>
+        <a
+          href="#enquire"
+          class="mobile-nav-link w-full text-center px-4 py-3 rounded-xl text-sm font-semibold text-white bg-saffron hover:bg-saffron-hover"
+        >
+          Apply for Franchise
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="relative bg-navy text-white overflow-hidden">
+      <!-- Subtle decorative background accents -->
+      <div class="absolute inset-0 pointer-events-none opacity-15">
+        <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-saffron blur-3xl"></div>
+        <div class="absolute bottom-0 -left-24 w-80 h-80 rounded-full bg-blue-400 blur-3xl"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+        <div class="max-w-4xl mx-auto text-center">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-saffron-light text-xs sm:text-sm font-semibold mb-6">
+            <span class="w-2 h-2 rounded-full bg-saffron"></span>
+            All India Computer Saksharta Mission (AICSM) • Est. 1999
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight text-white mb-6">
+            Empowering India Through <span class="text-saffron">Digital Literacy</span> &amp; Skill Development
+          </h1>
+
+          <p class="text-base sm:text-lg lg:text-xl text-slate-200 max-w-3xl mx-auto leading-relaxed mb-10">
+            All India Computer Saksharta Mission (AICSM) is a premier national organisation dedicated to accessible computer education, industry-aligned vocational training, and empowering entrepreneurs through authorized skill training center franchises across India.
+          </p>
+
+          <!-- Dual Hero CTAs -->
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-14">
+            <a
+              href="https://allindiacomputersakshartamission.setmore.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl text-base font-bold text-white bg-saffron hover:bg-saffron-hover shadow-lg shadow-saffron/25 transition-all"
+            >
+              Book a Consultation
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+            <a
+              href="https://www.slideshare.net/slideshow/all-india-computer-saksharta-mission-proposal/259433765"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl text-base font-bold text-white bg-white/10 hover:bg-white/20 border border-white/25 transition-all"
+            >
+              View Mission Proposal
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Key Stats Grid -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 max-w-5xl mx-auto">
+          <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-5 sm:p-6 text-center">
+            <div class="text-2xl sm:text-3xl font-extrabold text-saffron mb-1">Since 1999</div>
+            <div class="text-xs sm:text-sm text-slate-200 font-medium">25+ Years of Educational Excellence</div>
+          </div>
+          <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-5 sm:p-6 text-center">
+            <div class="text-2xl sm:text-3xl font-extrabold text-white mb-1">Pan-India</div>
+            <div class="text-xs sm:text-sm text-slate-200 font-medium">Growing Network of Training Centers</div>
+          </div>
+          <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-5 sm:p-6 text-center">
+            <div class="text-2xl sm:text-3xl font-extrabold text-saffron mb-1">100+</div>
+            <div class="text-xs sm:text-sm text-slate-200 font-medium">Vocational &amp; IT Skill Courses</div>
+          </div>
+          <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-5 sm:p-6 text-center">
+            <div class="text-2xl sm:text-3xl font-extrabold text-white mb-1">360°</div>
+            <div class="text-xs sm:text-sm text-slate-200 font-medium">End-to-End Franchise Support</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT & MISSION SECTION ==================== -->
+    <section id="about" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <span class="inline-block px-3.5 py-1 rounded-full bg-saffron-light text-saffron font-bold text-xs uppercase tracking-wider mb-4">
+              About AICSM
+            </span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight mb-5">
+              Bridging the Digital Divide Across Urban &amp; Rural India
+            </h2>
+            <p class="text-slate-600 text-base sm:text-lg leading-relaxed mb-5">
+              Founded in 1999, <strong>All India Computer Saksharta Mission (AICSM)</strong> works relentlessly to make quality computer education and job-ready vocational training affordable and accessible to youth in every corner of India.
+            </p>
+            <p class="text-slate-600 text-base leading-relaxed mb-8">
+              By combining structured curricula, recognized certification pathways, and a robust training center franchise model, AICSM equips students with practical digital skills while enabling education entrepreneurs to build sustainable skill development centers.
+            </p>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="flex items-start gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200">
+                <div class="w-10 h-10 rounded-lg bg-navy text-white flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-navy text-sm">Computer Literacy</h3>
+                  <p class="text-slate-600 text-xs mt-1">Foundational to advanced IT programs for students &amp; professionals.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200">
+                <div class="w-10 h-10 rounded-lg bg-saffron text-white flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-navy text-sm">Vocational Skills</h3>
+                  <p class="text-slate-600 text-xs mt-1">Career-focused training aligned with industry &amp; employment needs.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mission Pillars Card -->
+          <div class="bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+            <h3 class="text-xl font-bold text-navy mb-6 flex items-center gap-2">
+              <span class="w-2.5 h-6 rounded-full bg-saffron inline-block"></span>
+              Our Core Institutional Pillars
+            </h3>
+            <div class="space-y-4">
+              <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+                <h4 class="font-bold text-navy text-base mb-1">1. Inclusive Digital Empowerment</h4>
+                <p class="text-sm text-slate-600">Bringing structured computer literacy to tier-2, tier-3, and rural communities with affordable fee structures.</p>
+              </div>
+              <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+                <h4 class="font-bold text-navy text-base mb-1">2. Standardized Curriculum &amp; Assessment</h4>
+                <p class="text-sm text-slate-600">Up-to-date syllabi covering office automation, accounting, software development, hardware, and vocational trades.</p>
+              </div>
+              <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+                <h4 class="font-bold text-navy text-base mb-1">3. Authorized Training Center Network</h4>
+                <p class="text-sm text-slate-600">Supporting franchise partners with operational guidance, certification workflows, and NSDC-aligned skill initiatives.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== POPULAR COURSES SECTION ==================== -->
+    <section id="courses" class="py-16 sm:py-24 bg-slate-50 border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-saffron-light text-saffron font-bold text-xs uppercase tracking-wider mb-3">
+            Academic Programs
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight mb-4">
+            Popular Computer &amp; Vocational Courses
+          </h2>
+          <p class="text-slate-600 text-base sm:text-lg">
+            Practical, job-oriented courses designed to prepare learners for modern digital workplaces and self-employment.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Course 1: DCA -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-saffron/50 transition-all flex flex-col">
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-lg bg-navy text-white text-xs font-bold">6 Months</span>
+              <span class="text-xs font-semibold text-saffron">Diploma</span>
+            </div>
+            <h3 class="text-xl font-bold text-navy mb-2">DCA (Diploma in Computer Applications)</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5 flex-grow">
+              Comprehensive foundation in computer fundamentals, MS Office Suite, internet technologies, and digital office productivity.
+            </p>
+            <a href="#enquire" class="inline-flex items-center text-sm font-bold text-navy hover:text-saffron transition-colors">
+              Enquire Now →
+            </a>
+          </div>
+
+          <!-- Course 2: ADCA -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-saffron/50 transition-all flex flex-col">
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-lg bg-navy text-white text-xs font-bold">12 Months</span>
+              <span class="text-xs font-semibold text-saffron">Advanced Diploma</span>
+            </div>
+            <h3 class="text-xl font-bold text-navy mb-2">ADCA (Advanced Diploma in Computer Applications)</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5 flex-grow">
+              In-depth career program combining office automation, accounting basics, graphic design (DTP), web basics, and database management.
+            </p>
+            <a href="#enquire" class="inline-flex items-center text-sm font-bold text-navy hover:text-saffron transition-colors">
+              Enquire Now →
+            </a>
+          </div>
+
+          <!-- Course 3: Tally Prime & GST -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-saffron/50 transition-all flex flex-col">
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-lg bg-navy text-white text-xs font-bold">3–6 Months</span>
+              <span class="text-xs font-semibold text-saffron">Finance &amp; Accounts</span>
+            </div>
+            <h3 class="text-xl font-bold text-navy mb-2">Tally Prime &amp; GST</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5 flex-grow">
+              Hands-on computerized accounting, inventory management, payroll, TDS, e-invoicing, and GST return filing for business roles.
+            </p>
+            <a href="#enquire" class="inline-flex items-center text-sm font-bold text-navy hover:text-saffron transition-colors">
+              Enquire Now →
+            </a>
+          </div>
+
+          <!-- Course 4: Web & Software Development -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-saffron/50 transition-all flex flex-col">
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-lg bg-navy text-white text-xs font-bold">6–12 Months</span>
+              <span class="text-xs font-semibold text-saffron">Programming</span>
+            </div>
+            <h3 class="text-xl font-bold text-navy mb-2">Web &amp; Software Development</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5 flex-grow">
+              Learn HTML, CSS, JavaScript, Python, Java, C/C++, and modern web application development with project-based training.
+            </p>
+            <a href="#enquire" class="inline-flex items-center text-sm font-bold text-navy hover:text-saffron transition-colors">
+              Enquire Now →
+            </a>
+          </div>
+
+          <!-- Course 5: Hardware & Networking -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-saffron/50 transition-all flex flex-col">
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-lg bg-navy text-white text-xs font-bold">6–12 Months</span>
+              <span class="text-xs font-semibold text-saffron">IT Infrastructure</span>
+            </div>
+            <h3 class="text-xl font-bold text-navy mb-2">Hardware &amp; Networking</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5 flex-grow">
+              PC assembly, troubleshooting, operating system installation, LAN/WAN networking, and IT support technician readiness.
+            </p>
+            <a href="#enquire" class="inline-flex items-center text-sm font-bold text-navy hover:text-saffron transition-colors">
+              Enquire Now →
+            </a>
+          </div>
+
+          <!-- Course 6: Vocational Skill Programs -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-saffron/50 transition-all flex flex-col">
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-lg bg-navy text-white text-xs font-bold">Flexible</span>
+              <span class="text-xs font-semibold text-saffron">Skill Development</span>
+            </div>
+            <h3 class="text-xl font-bold text-navy mb-2">Vocational Skill Programs</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5 flex-grow">
+              Multi-sector vocational and employability programs designed to foster entrepreneurship and workforce readiness across India.
+            </p>
+            <a href="#enquire" class="inline-flex items-center text-sm font-bold text-navy hover:text-saffron transition-colors">
+              Enquire Now →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FRANCHISE & TRAINING CENTER SECTION ==================== -->
+    <section id="franchise" class="py-16 sm:py-24 bg-navy text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-saffron/20 text-saffron font-bold text-xs uppercase tracking-wider mb-4">
+              Franchise &amp; Partnership
+            </span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-5">
+              Start Your Own Authorized Computer &amp; Skill Training Center with AICSM
+            </h2>
+            <p class="text-slate-200 text-base sm:text-lg leading-relaxed mb-6">
+              Partner with All India Computer Saksharta Mission to launch or upgrade your computer and vocational training institute. Benefit from our established brand legacy, structured examination system, and dedicated center support.
+            </p>
+
+            <ul class="space-y-3 mb-8 text-slate-100 text-sm sm:text-base">
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-saffron text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                <span>Zero-hassle onboarding with transparent franchise terms and pan-India recognition.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-saffron text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                <span>Complete courseware, student registration portal, and verified certification support.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-saffron text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                <span>Guidance on becoming an NSDC-aligned authorized training center.</span>
+              </li>
+            </ul>
+
+            <div class="flex flex-wrap gap-3">
+              <a
+                href="#enquire"
+                class="px-6 py-3.5 rounded-xl bg-saffron hover:bg-saffron-hover text-white font-bold text-sm shadow-lg transition-all"
+              >
+                Apply for Franchise Today
+              </a>
+              <a
+                href="https://allindiacomputersakshartamission.setmore.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-sm transition-all"
+              >
+                Schedule Franchise Call
+              </a>
+            </div>
+          </div>
+
+          <!-- Embedded Key Franchise Resource Links -->
+          <div class="lg:col-span-5 bg-white text-slate-800 rounded-3xl p-6 sm:p-8 shadow-xl">
+            <h3 class="text-xl font-extrabold text-navy mb-2">Essential Franchise Resources</h3>
+            <p class="text-sm text-slate-600 mb-6">
+              Explore our official documentation, license archives, and step-by-step franchise guides:
+            </p>
+            <div class="space-y-3">
+              <a
+                href="https://archive.org/details/nsdc-2025-license"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="block p-4 rounded-2xl bg-slate-50 hover:bg-saffron-light border border-slate-200 hover:border-saffron transition-all group"
+              >
+                <div class="font-bold text-navy group-hover:text-saffron text-sm">NSDC 2025 License Archive →</div>
+                <div class="text-xs text-slate-500 mt-1">View official NSDC 2025 license documentation on Archive.org</div>
+              </a>
+
+              <a
+                href="https://www.slideshare.net/slideshow/all-india-computer-saksharta-mission-proposal/259433765"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="block p-4 rounded-2xl bg-slate-50 hover:bg-saffron-light border border-slate-200 hover:border-saffron transition-all group"
+              >
+                <div class="font-bold text-navy group-hover:text-saffron text-sm">AICSM Mission Proposal Presentation →</div>
+                <div class="text-xs text-slate-500 mt-1">Complete institutional &amp; franchise proposal on SlideShare</div>
+              </a>
+
+              <a
+                href="https://shubhendrasbecomensdcauthorizetcwithaicsm.quora.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="block p-4 rounded-2xl bg-slate-50 hover:bg-saffron-light border border-slate-200 hover:border-saffron transition-all group"
+              >
+                <div class="font-bold text-navy group-hover:text-saffron text-sm">Become an NSDC Authorized TC with AICSM (Quora) →</div>
+                <div class="text-xs text-slate-500 mt-1">Dedicated Q&amp;A space for NSDC training center authorization</div>
+              </a>
+
+              <a
+                href="https://productdiary.com/join-the-free-computer-vocational-training-center-franchise/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="block p-4 rounded-2xl bg-slate-50 hover:bg-saffron-light border border-slate-200 hover:border-saffron transition-all group"
+              >
+                <div class="font-bold text-navy group-hover:text-saffron text-sm">Free Computer &amp; Vocational Training Center Franchise Guide →</div>
+                <div class="text-xs text-slate-500 mt-1">Step-by-step overview on ProductDiary</div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE ENQUIRY FORM ==================== -->
+    <section id="enquire" class="py-16 sm:py-24 bg-white border-b border-slate-200">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-saffron-light text-saffron font-bold text-xs uppercase tracking-wider mb-3">
+            Get In Touch
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight mb-3">
+            Franchise &amp; Student Enquiry Form
+          </h2>
+          <p class="text-slate-600 text-base">
+            Submit your details below and our AICSM counseling &amp; franchise team will connect with you promptly.
+          </p>
+        </div>
+
+        <div class="bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-sm">
+          <!-- Confirmation Message Box (Hidden by default) -->
+          <div id="form-success" class="hidden mb-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900">
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center font-bold shrink-0">✓</div>
+              <div>
+                <h3 class="font-bold text-base">Enquiry Submitted Successfully!</h3>
+                <p id="form-success-detail" class="text-sm text-emerald-800 mt-1"></p>
+              </div>
+            </div>
+          </div>
+
+          <form id="enquiry-form" novalidate class="space-y-5">
+            <div class="grid sm:grid-cols-2 gap-5">
+              <!-- Full Name -->
+              <div>
+                <label for="fullName" class="block text-sm font-semibold text-navy mb-1.5">Full Name *</label>
+                <input
+                  type="text"
+                  id="fullName"
+                  name="fullName"
+                  placeholder="Enter your full name"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-800 focus:outline-none focus:ring-2 focus:ring-saffron focus:border-saffron"
+                  required
+                />
+                <p id="error-fullName" class="hidden text-xs text-red-600 font-medium mt-1">Please enter your full name.</p>
+              </div>
+
+              <!-- Email -->
+              <div>
+                <label for="email" class="block text-sm font-semibold text-navy mb-1.5">Email Address *</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-800 focus:outline-none focus:ring-2 focus:ring-saffron focus:border-saffron"
+                  required
+                />
+                <p id="error-email" class="hidden text-xs text-red-600 font-medium mt-1">Please enter a valid email address.</p>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-5">
+              <!-- Phone -->
+              <div>
+                <label for="phone" class="block text-sm font-semibold text-navy mb-1.5">Phone / WhatsApp Number *</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="+91 98765 43210"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-800 focus:outline-none focus:ring-2 focus:ring-saffron focus:border-saffron"
+                  required
+                />
+                <p id="error-phone" class="hidden text-xs text-red-600 font-medium mt-1">Please enter a valid 10-digit phone number.</p>
+              </div>
+
+              <!-- Enquiry Type -->
+              <div>
+                <label for="enquiryType" class="block text-sm font-semibold text-navy mb-1.5">Enquiry Type *</label>
+                <select
+                  id="enquiryType"
+                  name="enquiryType"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-800 focus:outline-none focus:ring-2 focus:ring-saffron focus:border-saffron"
+                  required
+                >
+                  <option value="">Select an option</option>
+                  <option value="Training Center Franchise">Training Center Franchise</option>
+                  <option value="NSDC Authorized TC Partnership">NSDC Authorized TC Partnership</option>
+                  <option value="Student Course Admission">Student Course Admission</option>
+                  <option value="General Information">General Information</option>
+                </select>
+                <p id="error-enquiryType" class="hidden text-xs text-red-600 font-medium mt-1">Please select an enquiry type.</p>
+              </div>
+            </div>
+
+            <!-- City / State -->
+            <div>
+              <label for="location" class="block text-sm font-semibold text-navy mb-1.5">City &amp; State *</label>
+              <input
+                type="text"
+                id="location"
+                name="location"
+                placeholder="e.g., Jaipur, Rajasthan"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-800 focus:outline-none focus:ring-2 focus:ring-saffron focus:border-saffron"
+                required
+              />
+              <p id="error-location" class="hidden text-xs text-red-600 font-medium mt-1">Please enter your city and state.</p>
+            </div>
+
+            <!-- Message -->
+            <div>
+              <label for="message" class="block text-sm font-semibold text-navy mb-1.5">Message / Requirements</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Tell us about your training center goals or the course you are interested in..."
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-800 focus:outline-none focus:ring-2 focus:ring-saffron focus:border-saffron"
+              ></textarea>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+              <p class="text-xs text-slate-500">
+                Prefer a direct call? <a href="https://allindiacomputersakshartamission.setmore.com/" target="_blank" rel="noopener noreferrer" class="text-navy font-semibold underline hover:text-saffron">Book an appointment online</a>.
+              </p>
+              <button
+                type="submit"
+                class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-saffron hover:bg-saffron-hover text-white font-bold text-sm shadow-md transition-all"
+              >
+                Submit Enquiry
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== AICSM OFFICIAL NETWORK, RESOURCES & COMMUNITY LINKS ==================== -->
+    <section id="network" class="py-16 sm:py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-saffron-light text-saffron font-bold text-xs uppercase tracking-wider mb-3">
+            Connected Ecosystem
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight mb-4">
+            AICSM Official Network, Resources &amp; Community Links
+          </h2>
+          <p class="text-slate-600 text-base">
+            Explore our complete directory of official social channels, publications, franchise guides, and partner community profiles across the web.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10" role="tablist" aria-label="Filter AICSM Links">
+          <button type="button" data-filter="all" class="filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-navy text-white shadow-sm transition-all">
+            All Links (43)
+          </button>
+          <button type="button" data-filter="official" class="filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-navy transition-all">
+            Official &amp; Social
+          </button>
+          <button type="button" data-filter="publications" class="filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-navy transition-all">
+            Publications &amp; Presentations
+          </button>
+          <button type="button" data-filter="franchise" class="filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-navy transition-all">
+            Franchise &amp; Skill Resources
+          </button>
+          <button type="button" data-filter="community" class="filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-navy transition-all">
+            Community &amp; Partner Profiles
+          </button>
+        </div>
+
+        <!-- Multi-Column Categorized Cards -->
+        <div class="grid md:grid-cols-2 gap-6">
+
+          <!-- Category 1: Official & Social (11 links) -->
+          <div class="link-category-card bg-white rounded-3xl p-6 sm:p-7 border border-slate-200 shadow-sm" data-category="official">
+            <div class="flex items-center gap-3 mb-5 pb-4 border-b border-slate-100">
+              <div class="w-10 h-10 rounded-xl bg-navy text-white flex items-center justify-center font-bold text-sm">01</div>
+              <div>
+                <h3 class="text-lg font-extrabold text-navy">Official &amp; Social</h3>
+                <p class="text-xs text-slate-500">Connect with AICSM on official social &amp; booking platforms</p>
+              </div>
+            </div>
+            <ul class="space-y-2.5 text-sm">
+              <!-- Link 1 -->
+              <li><a href="https://www.linkedin.com/in/all-india-computer-saksharta-mission-aicsm-873442106/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM LinkedIn Profile</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 2 -->
+              <li><a href="https://www.facebook.com/allindiacomputer" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Official Facebook Page</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 9 -->
+              <li><a href="https://allindiacomputersakshartamission.setmore.com/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Online Appointment Booking (Setmore)</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 22 -->
+              <li><a href="https://bento.me/aicsm" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Bio &amp; Link Hub on Bento</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 20 (second Facebook link verbatim) -->
+              <li><a href="https://www.facebook.com/allindiacomputer" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>All India Computer Saksharta Mission Facebook Community</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 21 -->
+              <li><a href="https://app.parler.com/rjits" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>RJITS AICSM on Parler</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 36 -->
+              <li><a href="https://app.parler.com/shub121" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Representative on Parler (Shub121)</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 32 -->
+              <li><a href="https://gettr.com/user/e146118639596867584" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Updates on GETTR</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 28 -->
+              <li><a href="https://lu.ma/user/usr-EowOBO8qJcKcaNS" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Events &amp; Sessions on Luma</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 34 -->
+              <li><a href="https://www.producthunt.com/@rjits_aicsm" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>RJITS AICSM on Product Hunt</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 11 -->
+              <li><a href="https://www.wantedly.com/id/rjits_aicsm" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>RJITS AICSM on Wantedly</span><span class="text-xs text-slate-400">↗</span></a></li>
+            </ul>
+          </div>
+
+          <!-- Category 2: Publications & Presentations (8 links) -->
+          <div class="link-category-card bg-white rounded-3xl p-6 sm:p-7 border border-slate-200 shadow-sm" data-category="publications">
+            <div class="flex items-center gap-3 mb-5 pb-4 border-b border-slate-100">
+              <div class="w-10 h-10 rounded-xl bg-saffron text-white flex items-center justify-center font-bold text-sm">02</div>
+              <div>
+                <h3 class="text-lg font-extrabold text-navy">Publications &amp; Presentations</h3>
+                <p class="text-xs text-slate-500">Brochures, slide decks, newsletters &amp; digital archives</p>
+              </div>
+            </div>
+            <ul class="space-y-2.5 text-sm">
+              <!-- Link 29 -->
+              <li><a href="https://www.slideshare.net/slideshow/all-india-computer-saksharta-mission-proposal/259433765" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Mission Proposal on SlideShare</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 6 -->
+              <li><a href="https://issuu.com/aicsm_1999" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM 1999 Digital Publications on Issuu</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 40 -->
+              <li><a href="http://slideonline.com/aicsm" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Presentations on SlideOnline</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 41 -->
+              <li><a href="https://www.magcloud.com/user/aicsm" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Print &amp; Magazine Catalog on MagCloud</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 27 -->
+              <li><a href="https://secure.smore.com/n/qpg3t-internal-weekly-update" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Internal Weekly Update Newsletter (Smore)</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 15 -->
+              <li><a href="https://noti.st/shub12" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Speaker Decks &amp; Talks on Notist</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 42 -->
+              <li><a href="https://www.ted.com/profiles/34075773/about" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Community Profile on TED</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 43 -->
+              <li><a href="https://genius.com/AICSM" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Knowledge Annotations on Genius</span><span class="text-xs text-slate-400">↗</span></a></li>
+            </ul>
+          </div>
+
+          <!-- Category 3: Franchise & Skill Resources (9 links) -->
+          <div class="link-category-card bg-white rounded-3xl p-6 sm:p-7 border border-slate-200 shadow-sm" data-category="franchise">
+            <div class="flex items-center gap-3 mb-5 pb-4 border-b border-slate-100">
+              <div class="w-10 h-10 rounded-xl bg-navy text-white flex items-center justify-center font-bold text-sm">03</div>
+              <div>
+                <h3 class="text-lg font-extrabold text-navy">Franchise &amp; Skill Resources</h3>
+                <p class="text-xs text-slate-500">NSDC licensing, franchise guides &amp; funding profiles</p>
+              </div>
+            </div>
+            <ul class="space-y-2.5 text-sm">
+              <!-- Link 37 -->
+              <li><a href="https://archive.org/details/nsdc-2025-license" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>NSDC 2025 License Archive</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 25 -->
+              <li><a href="https://shubhendrasbecomensdcauthorizetcwithaicsm.quora.com/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>Become NSDC Authorized TC with AICSM (Quora)</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 38 -->
+              <li><a href="https://productdiary.com/join-the-free-computer-vocational-training-center-franchise/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>Join Free Computer &amp; Vocational Training Center Franchise</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 7 -->
+              <li><a href="https://.in/unlocking-success-why-all-india-computer-saksharta-mission-reign" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>Unlocking Success: Why AICSM Reigns (Part 1)</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 8 -->
+              <li><a href="s-as-the-ultimate-franchise-for-skill-training-centers/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>Ultimate Franchise for Skill Training Centers (Part 2)</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 3 -->
+              <li><a href="https://www.fundable.com/all-india-computer-saksharta-mission" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Institutional Profile on Fundable</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 33 -->
+              <li><a href="https://www.nairaland.com/8203927/join-all-india-computer-saksharta" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>Join All India Computer Saksharta Mission Forum (Nairaland)</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 17 -->
+              <li><a href="https://www.indiegogo.com/en/profile/tak12#/overview" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Initiative Profile on Indiegogo</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 26 -->
+              <li><a href="https://tiltify.com/@shub12/profile" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Social Impact Profile on Tiltify</span><span class="text-xs text-slate-400">↗</span></a></li>
+            </ul>
+          </div>
+
+          <!-- Category 4: Community & Partner Profiles (15 links) -->
+          <div class="link-category-card bg-white rounded-3xl p-6 sm:p-7 border border-slate-200 shadow-sm" data-category="community">
+            <div class="flex items-center gap-3 mb-5 pb-4 border-b border-slate-100">
+              <div class="w-10 h-10 rounded-xl bg-saffron text-white flex items-center justify-center font-bold text-sm">04</div>
+              <div>
+                <h3 class="text-lg font-extrabold text-navy">Community &amp; Partner Profiles</h3>
+                <p class="text-xs text-slate-500">Developer, design, discussion &amp; web community presences</p>
+              </div>
+            </div>
+            <ul class="space-y-2 text-sm">
+              <!-- Link 16 -->
+              <li><a href="https://replit.com/@rjits" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>RJITS Coding &amp; Projects on Replit</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 12 -->
+              <li><a href="https://themler.io/User" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Web Design Profile on Themler</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 18 -->
+              <li><a href="https://desall.com/User/SanjanaPatel/Profile/Preview" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>Design Partner Profile on Desall</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 19 -->
+              <li><a href="https://www.deviantart.com/shub99910/about" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>Creative Portfolio on DeviantArt</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 23 -->
+              <li><a href="https://gifyu.com/rjitsaicsm" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>RJITS AICSM Media Gallery on Gifyu</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 24 -->
+              <li><a href="https://www.bitsdujour.com/profiles/ccy4vc" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Software Community on BitsDuJour</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 31 -->
+              <li><a href="https://disqus.com/by/rjitsaicsm/about" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>RJITS AICSM Discussions on Disqus</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 30 -->
+              <li><a href="https://profile.hatena.ne.jp/shub121/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Member Profile on Hatena</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 35 -->
+              <li><a href="https://phat4life.mn.co/members/34795309" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Member Profile on Mighty Networks</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 39 -->
+              <li><a href="https://knowyourmeme.com/users/aicsm-skills-management" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Skills Management Community Profile</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 14 -->
+              <li><a href="https://manifold.markets/RjitsAicsm" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>RJITS AICSM on Manifold Markets</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 13 -->
+              <li><a href="https://projectnoah.org/users/shub12" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Outreach on Project Noah</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 4 -->
+              <li><a href="https://findpenguins.com/3fzce7pucqgxz" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>AICSM Journey Log on FindPenguins</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 5 -->
+              <li><a href="https://musicbrainz.org/user/Takshay12" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>Community Contributor on MusicBrainz</span><span class="text-xs text-slate-400">↗</span></a></li>
+              <!-- Link 10 -->
+              <li><a href="https://www.fuelly.com/driver/shub12" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-saffron font-medium transition-colors"><span>Community Member Profile on Fuelly</span><span class="text-xs text-slate-400">↗</span></a></li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-navy-dark text-slate-300 pt-14 pb-8 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-white/10">
+        <!-- Brand Info -->
+        <div class="lg:col-span-2">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-white font-extrabold text-base">
+              <span class="text-saffron">AI</span>CSM
+            </div>
+            <span class="text-white font-bold text-lg">All India Computer Saksharta Mission</span>
+          </div>
+          <p class="text-sm text-slate-400 max-w-md leading-relaxed mb-5">
+            Empowering India through digital literacy, career-ready vocational skill development, and authorized training center franchises since 1999.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="https://www.linkedin.com/in/all-india-computer-saksharta-mission-aicsm-873442106/" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-white/10 hover:bg-saffron text-white text-xs font-semibold transition-colors">LinkedIn</a>
+            <a href="https://www.facebook.com/allindiacomputer" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-white/10 hover:bg-saffron text-white text-xs font-semibold transition-colors">Facebook</a>
+            <a href="https://bento.me/aicsm" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-white/10 hover:bg-saffron text-white text-xs font-semibold transition-colors">Bento Hub</a>
+            <a href="https://issuu.com/aicsm_1999" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-white/10 hover:bg-saffron text-white text-xs font-semibold transition-colors">Issuu</a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#about" class="hover:text-saffron transition-colors">About AICSM</a></li>
+            <li><a href="#courses" class="hover:text-saffron transition-colors">Popular Courses</a></li>
+            <li><a href="#franchise" class="hover:text-saffron transition-colors">Franchise Opportunity</a></li>
+            <li><a href="#network" class="hover:text-saffron transition-colors">Official Network &amp; Links</a></li>
+            <li><a href="#enquire" class="hover:text-saffron transition-colors">Enquiry Form</a></li>
+          </ul>
+        </div>
+
+        <!-- Key Resources -->
+        <div>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Key Resources</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="https://allindiacomputersakshartamission.setmore.com/" target="_blank" rel="noopener noreferrer" class="hover:text-saffron transition-colors">Book a Consultation</a></li>
+            <li><a href="https://www.slideshare.net/slideshow/all-india-computer-saksharta-mission-proposal/259433765" target="_blank" rel="noopener noreferrer" class="hover:text-saffron transition-colors">Mission Proposal</a></li>
+            <li><a href="https://archive.org/details/nsdc-2025-license" target="_blank" rel="noopener noreferrer" class="hover:text-saffron transition-colors">NSDC 2025 License</a></li>
+            <li><a href="https://shubhendrasbecomensdcauthorizetcwithaicsm.quora.com/" target="_blank" rel="noopener noreferrer" class="hover:text-saffron transition-colors">NSDC TC Guide (Quora)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>&copy; <span id="current-year">2026</span> All India Computer Saksharta Mission (AICSM). All rights reserved.</p>
+        <p>Digital Literacy &amp; Vocational Skill Development Across India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Set current year in footer
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      // 1. Mobile Navigation Menu Toggle
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+      const toggleMobileMenu = (forceClose = false) => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        if (forceClose || !isHidden) {
+          mobileMenu.classList.add('hidden');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        } else {
+          mobileMenu.classList.remove('hidden');
+          iconOpen.classList.add('hidden');
+          iconClose.classList.remove('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'true');
+        }
+      };
+
+      if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener('click', () => toggleMobileMenu());
+      }
+
+      mobileNavLinks.forEach((link) => {
+        link.addEventListener('click', () => toggleMobileMenu(true));
+      });
+
+      // 2. Network & Resources Category Filter Tabs
+      const filterTabs = document.querySelectorAll('.filter-tab');
+      const categoryCards = document.querySelectorAll('.link-category-card');
+
+      filterTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const selectedFilter = tab.getAttribute('data-filter');
+
+          // Update active tab styling
+          filterTabs.forEach((t) => {
+            t.classList.remove('bg-navy', 'text-white', 'shadow-sm');
+            t.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+          });
+          tab.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+          tab.classList.add('bg-navy', 'text-white', 'shadow-sm');
+
+          // Show/hide category cards
+          categoryCards.forEach((card) => {
+            const cardCategory = card.getAttribute('data-category');
+            if (selectedFilter === 'all' || cardCategory === selectedFilter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // 3. Interactive Enquiry Form Validation & Submission
+      const enquiryForm = document.getElementById('enquiry-form');
+      const formSuccess = document.getElementById('form-success');
+      const formSuccessDetail = document.getElementById('form-success-detail');
+
+      const showError = (fieldId, show) => {
+        const inputEl = document.getElementById(fieldId);
+        const errorEl = document.getElementById(`error-${fieldId}`);
+        if (!inputEl || !errorEl) return;
+
+        if (show) {
+          errorEl.classList.remove('hidden');
+          inputEl.classList.add('border-red-500', 'ring-1', 'ring-red-500');
+        } else {
+          errorEl.classList.add('hidden');
+          inputEl.classList.remove('border-red-500', 'ring-1', 'ring-red-500');
+        }
+      };
+
+      if (enquiryForm) {
+        enquiryForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+
+          try {
+            const fullName = document.getElementById('fullName').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const enquiryType = document.getElementById('enquiryType').value;
+            const location = document.getElementById('location').value.trim();
+
+            let isValid = true;
+
+            // Validate Full Name
+            if (fullName.length < 2) {
+              showError('fullName', true);
+              isValid = false;
+            } else {
+              showError('fullName', false);
+            }
+
+            // Validate Email
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+              showError('email', true);
+              isValid = false;
+            } else {
+              showError('email', false);
+            }
+
+            // Validate Phone (at least 10 digits)
+            const digitsOnly = phone.replace(/\D/g, '');
+            if (digitsOnly.length < 10) {
+              showError('phone', true);
+              isValid = false;
+            } else {
+              showError('phone', false);
+            }
+
+            // Validate Enquiry Type
+            if (!enquiryType) {
+              showError('enquiryType', true);
+              isValid = false;
+            } else {
+              showError('enquiryType', false);
+            }
+
+            // Validate Location
+            if (location.length < 2) {
+              showError('location', true);
+              isValid = false;
+            } else {
+              showError('location', false);
+            }
+
+            if (isValid) {
+              formSuccessDetail.textContent = `Thank you, ${fullName}! Your enquiry regarding "${enquiryType}" from ${location} has been received. Our AICSM team will contact you at ${email} or ${phone} shortly.`;
+              formSuccess.classList.remove('hidden');
+              enquiryForm.reset();
+              formSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+          } catch (err) {
+            console.error('Form validation error:', err);
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
